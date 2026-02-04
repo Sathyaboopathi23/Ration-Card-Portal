@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .stepper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 25vh;
+        }
+
+        .step {
+            width: 48px;
+            height: 48px;
+            background: #2f327d;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .line {
+            flex: 1;
+            height: 4px;
+            background: #fff;
+        }
+
+        .line.active {
+            background: #2f327d;
+        }
+
+        .doc-card{
+            background:#fdfefe;
+            border-radius:6px;
+            box-shadow:0 3px 6px rgba(0,0,0,.2);
+            padding:16px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            margin-bottom:14px;
+        }
+
+        .doc-left{
+            display:flex;
+            gap:14px;
+        }
+
+        .doc-icon{
+            width:42px;
+            height:42px;
+            background:#eef2f6;
+            border-radius:8px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:20px;
+        }
+
+        .doc-title{
+            font-weight:600;
+            margin-bottom:2px;
+        }
+
+        .doc-desc{
+            font-size:14px;
+            color:#4a76b3;
+        }
+
+        .upload-btn{
+            border-radius:10px;
+            padding:6px 14px;
+            font-size:14px;
+            box-shadow:0 2px 4px rgba(0,0,0,.2);
+        }
+
+        .uploaded{
+            background:#3b3f8c !important;
+            color:#fff !important;
+        }
+
+        .next-btn, .add-btn{
+            background:#3b3f8f;
+            color:#fff;
+            padding:10px 26px;
+            border-radius:10px;
+            border:none;
+            font-weight:600;
+        }
+        
+        .next-btn:hover, .add-btn:hover{
+            background:#2f3273;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="home.html">G-E-PORTAL</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn btn-login ms-2" href="logIn.html">Login</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+    <div class="stepper mb-5">
+        <div class="step">1</div>
+        <div class="line active"></div>
+        <div class="step">2</div>
+        <div class="line active"></div>
+        <div class="step">3</div>
+        <div class="line active"></div>
+        <div class="step">4</div>
+    </div>
+
+    <h3 class="fw-bold mb-2 fs-2">Upload Documents</h3>
+    <p class="mb-4 fs-4">Please upload the following documents to complete your application. Ensure all documents are clear and legible.</p>
+
+    <h4 class="mb-3 fw-bold">Required Documents</h5>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div>
+                <div class="doc-title">Aadhaar Card</div>
+                <div class="doc-desc">Upload a clear copy of your Aadhaar card.</div>
+            </div>
+        </div>
+        <button class="btn btn-light upload-btn" onclick="markUploaded(this)">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div>
+                <div class="doc-title">Address Proof</div>
+                <div class="doc-desc">Upload any document as proof of your current address.</div>
+            </div>
+        </div>
+        <button class="btn btn-light upload-btn" onclick="markUploaded(this)">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div>
+                <div class="doc-title">Income Certificate</div>
+                <div class="doc-desc">Upload your income certificate issued by authority.</div>
+            </div>
+        </div>
+        <button class="btn btn-light upload-btn" onclick="markUploaded(this)">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div>
+                <div class="doc-title">Passport Photo</div>
+                <div class="doc-desc">Upload a recent passport-sized photograph.</div>
+            </div>
+        </div>
+        <button class="btn btn-light upload-btn" onclick="markUploaded(this)">Upload</button>
+    </div>
+
+    <div class="doc-card mb-4">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div>
+                <div class="doc-title">Marriage Certificate</div>
+                <div class="doc-desc">Upload your married certificate.</div>
+            </div>
+        </div>
+        <button class="btn btn-light upload-btn" onclick="markUploaded(this)">Upload</button>
+    </div>
+
+    <div class="d-flex justify-content-between">
+        <button class="btn btn-outline-secondary px-4" onclick="window.location.href='familyDetail.html'">Previous</button>
+        <button class="btn next-btn px-4" onclick="window.location.href='review.html'">Submit Application</button>
+    </div>
+
+</div>
+
+<script>
+function markUploaded(btn){
+    btn.innerText = "Uploaded";
+    btn.classList.add("uploaded");
+}
+</script>
+
+<footer class="footer-section">
+    <div class="container">
+        <div class="row text-center text-md-start footer-links">
+            <div class="col-md-4 mb-3 mb-md-0 text-md-start text-center">
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0 text-center">
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="col-md-4 text-md-end text-center">
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+
+        <div class="text-center footer-copy mt-4">
+            © 2024 Ration Card Services. All rights reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

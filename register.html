@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .register-section {
+            padding: 100px 15px 80px;
+            min-height: 100vh;
+        }
+
+        .register-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-top: 50px;
+            margin-bottom: 40px;
+            color: #0f172a;
+        }
+
+        .register-box {
+            max-width:800px;
+            margin: auto;
+        }
+
+        .form-label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #0f172a;
+        }
+
+        .form-control {
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .otp {
+            text-align: right;
+            margin-top: 6px;
+        }
+
+        
+
+        .register-btn {
+            background-color: #3b3f8f;
+            color: #ffffff;
+            width: 100%;
+            padding: 12px;
+            font-weight: 600;
+            border-radius: 10px;
+            border: none;
+            margin-top: 25px;
+        }
+
+        .register-btn:hover {
+            background-color: #2f3273;
+        }
+
+        .login-text {
+            text-align: center;
+            margin-top: 30px;
+            font-weight: 500;
+        }
+
+        .login-text a {
+            text-decoration: none;
+            color: #3b82f6;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="home.html">G-E-PORTAL</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn btn-login ms-2" href="logIn.html">Login</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="register-section">
+    <div class="container">
+
+        <h2 class="register-title">New User Registration</h2>
+
+        <div class="register-box">
+
+            <div class="mb-4">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" placeholder="Enter your full name">
+            </div>
+
+            <div class="mb-2">
+                <label class="form-label">Mobile Number</label>
+                <input type="tel"
+                    class="form-control"
+                    placeholder="Enter your mobile number"
+                    pattern="[0-9]{10}"
+                    maxlength="10">
+            </div>
+
+            <div class="otp">
+                <button class="btn btn-outline-secondary">Get OTP</button>
+            </div>
+
+            <div class="my-4">
+                <label class="form-label">OTP</label>
+                <input type="text" class="form-control" placeholder="Enter otp" pattern="\d{6}" maxlength="6">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Aadhaar number</label>
+                <input type="text"  class="form-control" placeholder="Enter Aadhaar number" pattern="\d{12}" maxlength="12">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" placeholder="Enter your password">
+            </div>
+
+            <button class="register-btn" onclick="window.location.href='applicantDetail.html'">Register</button>
+
+            <div class="login-text">
+                Already have an account? <a href="logIn.html">Login</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer-section">
+    <div class="container">
+        <div class="row text-center text-md-start footer-links">
+            <div class="col-md-4 mb-3 mb-md-0 text-md-start text-center">
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0 text-center">
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="col-md-4 text-md-end text-center">
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+
+        <div class="text-center footer-copy mt-4">
+            © 2024 Ration Card Services. All rights reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

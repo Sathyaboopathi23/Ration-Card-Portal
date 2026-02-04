@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+         .welcome-text {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 40px 0 30px;
+        }
+
+        .apply-card {
+            background: #fdfefe;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .apply-card h5 {
+            font-weight: 600;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .apply-card p {
+            color: #5981b4;
+            font-size: 18px;
+        }
+
+        .apply-btn {
+            background-color: #e9ecef;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+
+        .apply-btn:hover {
+            background-color: #d6dce3;
+        }
+
+        .apply-image {
+            background: #fde1c1;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .apply-image img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="home.html">G-E-PORTAL</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn btn-login ms-2" href="logIn.html">Login</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="welcome-text" style="margin-top: 100px;">
+        Welcome, Priya Sharma
+    </div>
+
+    <div class="apply-card">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5>Apply for New Ration Card</h5>
+                <p>
+                    Start your application for a new ration card.
+                    Ensure you have all required documents ready.
+                </p>
+
+                <button class="apply-btn" onclick="window.location.href='applicantDetail.html'">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <div class="apply-image">
+                    <img src="images/Depth 6, Frame 2.jpg" alt="Ration Card Illustration">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="apply-card">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5>View/Edit Application</h5>
+                <p>
+                    Review or modify your existing application details. Make sure all information is accuate
+                </p>
+
+                <button class="apply-btn" onclick="window.location.href='edit.html'">
+                   View/Edit
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <div class="apply-image">
+                    <img src="images/Depth 6, Frame 3.jpg" alt="Ration Card Illustration">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="apply-card">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5>Upload Documents</h5>
+                <p>
+                    Upload necessary documents to support your application. Accepted formats: PDF, JPG.
+                </p>
+
+                <button class="apply-btn" onclick="window.location.href='upload.html'">
+                   Upload
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <div class="apply-image">
+                    <img src="images/Depth 6, Frame 4.jpg" alt="Ration Card Illustration">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="apply-card">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5>Check Application Status</h5>
+                <p>
+                    Track the progress of your application. Get real-time updates on its approval statue.
+                </p>
+
+                <button class="apply-btn" onclick="window.location.href='trackingStatus.html'">
+                   Check Status
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <div class="apply-image">
+                    <img src="images/Depth 6, Frame 3.jpg" alt="Ration Card Illustration">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="apply-card">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5>Download Ration Card</h5>
+                <p>
+                    Download your approved ration card. Keep a digital copy for your records.
+                </p>
+
+                <button class="apply-btn" onclick="window.location.href='download.html'">
+                   Download
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <div class="apply-image">
+                    <img src="images/Depth 6, Frame 5.jpg" alt="Ration Card Illustration">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="apply-card">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5>Profile</h5>
+                <p>
+                    Manage your personal information and settings. Update contact details and preferences.
+                </p>
+
+                <button class="apply-btn" onclick="window.location.href='profile.html'">
+                   Manage Profile
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <div class="apply-image">
+                    <img src="images/Depth 6, Frame 7.jpg" alt="Ration Card Illustration">
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer class="footer-section">
+    <div class="container">
+        <div class="row text-center text-md-start footer-links">
+            <div class="col-md-4 mb-3 mb-md-0 text-md-start text-center">
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0 text-center">
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="col-md-4 text-md-end text-center">
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+
+        <div class="text-center footer-copy mt-4">
+            © 2024 Ration Card Services. All rights reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
